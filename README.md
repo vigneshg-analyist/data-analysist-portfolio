@@ -4,7 +4,7 @@ Two hands-on portfolio projects built with **synthetic/sample data** (clearly la
 
 ## 1. Excel — Retail Sales Performance Dashboard
 Folder: `01-excel-retail-sales-dashboard/`
-- `Retail_Sales_Performance_Dashboard.xlsx` — 600 synthetic retail orders (2025) with a KPI dashboard, region dropdown, three linked charts, formula-driven summary tables (SUMIFS/COUNTIFS/AVERAGEIFS), conditional formatting and a filtered data table.
+- `Retail_Sales_Performance_Dashboard.xlsx` — 2,400 synthetic retail orders (2024–2025) with an interactive KPI dashboard (region + year dropdowns, 8 KPIs, 4 charts), year-on-year monthly trend, product performance with Top 10 ranking, region × category matrix, discount-vs-margin and returns analysis — all formula-driven (SUMIFS/COUNTIFS/AVERAGEIFS/RANK) with conditional formatting.
 - Headline numbers: ₹2,545,002 revenue, ₹904,602 profit (35.5% margin), ₹4,242 average order value; top region South, top category Home & Kitchen.
 
 ## 2. SQL + Python — Customer Orders Analysis
