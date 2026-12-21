@@ -15,7 +15,7 @@
 - Columns: Order ID, Date, Month (formula), Region, City, Channel, Category, Product, Units, Unit Price, Discount %, Revenue (formula), Cost, Profit (formula), Profit Margin (formula).
 
 ## Workbook structure
-- **README** — purpose, methods, findings, interview explanation.
+- **README** — purpose, methods, findings.
 - **Dashboard** — overall KPI cards, a region dropdown (data validation) with selected-region KPIs, key findings, and three native Excel charts (revenue by region, monthly trend, revenue by category).
 - **Summary** — pivot-style tables by region, category, channel and month. Every value is a live formula: `SUMIFS`, `COUNTIFS`, `AVERAGEIFS`, `IFERROR`.
 - **Data** — clean 600-row dataset as a filtered Excel Table with conditional formatting (margin colour scale, negative-profit alerts).
@@ -34,12 +34,3 @@ Formulas (`SUM`, `AVERAGE`, `COUNT`/`COUNTA`, `SUMIFS`, `COUNTIFS`, `AVERAGEIFS`
 
 ## How to use
 Open the workbook, go to **Dashboard**, and change the region dropdown in cell **B3** — the selected-region KPIs recalculate instantly. Edit any value on the **Data** sheet and the Summary tables, KPIs and charts update automatically because they are formula-driven.
-
-## Interview talking points
-- “I structured the raw data as an Excel Table and created Month, Revenue, Profit and Margin with formulas so the logic is transparent and repeatable.”
-- “Instead of hard-coding totals, I built pivot-style summaries with SUMIFS/COUNTIFS/AVERAGEIFS, so the dashboard stays correct when data changes.”
-- “I added a data-validation region selector and conditional formatting so a manager can spot the best/worst margin areas quickly.”
-- “The headline insight was South region and Home & Kitchen category driving revenue, with a 35.5% overall margin — and I can explain exactly which formulas produced those numbers.”
-
-## Limitations & next steps
-Synthetic data demonstrates method, not a real market. Next steps: Power Query for repeatable data cleaning, PivotTables/PivotCharts, and rebuilding the dashboard in Power BI with DAX measures.
