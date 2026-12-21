@@ -1,0 +1,801 @@
+order_id,customer_id,product_id,order_date,quantity,discount_pct,status,payment_method
+1,32,4,2025-01-02,1,0.1,Delivered,Cash on Delivery
+2,111,13,2025-01-04,1,0.05,Delivered,Cash on Delivery
+3,72,7,2025-01-05,4,0.15,Delivered,Cash on Delivery
+4,55,1,2025-01-05,1,0.15,Delivered,UPI
+5,27,14,2025-01-07,1,0.0,Delivered,Net Banking
+6,4,19,2025-01-07,2,0.05,Cancelled,Card
+7,80,12,2025-01-08,1,0.1,Delivered,Card
+8,47,6,2025-01-09,3,0.0,Delivered,Card
+9,61,1,2025-01-10,1,0.0,Delivered,Card
+10,13,9,2025-01-10,1,0.1,Delivered,Cash on Delivery
+11,71,19,2025-01-11,1,0.05,Delivered,UPI
+12,73,12,2025-01-12,1,0.0,Delivered,Card
+13,19,20,2025-01-12,1,0.05,Shipped,UPI
+14,51,13,2025-01-13,1,0.15,Delivered,Cash on Delivery
+15,34,18,2025-01-13,1,0.15,Delivered,Card
+16,80,12,2025-01-13,6,0.0,Returned,Cash on Delivery
+17,38,8,2025-01-13,1,0.05,Shipped,Net Banking
+18,97,6,2025-01-13,2,0.05,Delivered,Net Banking
+19,62,13,2025-01-14,1,0.0,Delivered,Cash on Delivery
+20,120,4,2025-01-14,1,0.05,Shipped,Cash on Delivery
+21,60,16,2025-01-15,1,0.2,Delivered,Net Banking
+22,68,13,2025-01-15,1,0.0,Delivered,UPI
+23,53,6,2025-01-15,3,0.1,Delivered,UPI
+24,114,15,2025-01-15,2,0.0,Shipped,Cash on Delivery
+25,118,6,2025-01-16,2,0.05,Delivered,Cash on Delivery
+26,45,9,2025-01-17,1,0.2,Returned,UPI
+27,54,15,2025-01-17,1,0.1,Delivered,Card
+28,57,20,2025-01-17,1,0.0,Returned,Cash on Delivery
+29,22,3,2025-01-18,1,0.15,Cancelled,UPI
+30,118,3,2025-01-18,1,0.0,Delivered,Net Banking
+31,63,10,2025-01-18,2,0.1,Delivered,Card
+32,68,12,2025-01-19,1,0.0,Delivered,UPI
+33,34,15,2025-01-20,2,0.05,Delivered,Card
+34,88,16,2025-01-20,1,0.05,Returned,Card
+35,31,11,2025-01-22,1,0.05,Delivered,Net Banking
+36,77,1,2025-01-22,5,0.1,Delivered,UPI
+37,54,17,2025-01-22,1,0.0,Shipped,Net Banking
+38,43,10,2025-01-22,2,0.2,Shipped,Cash on Delivery
+39,41,20,2025-01-23,6,0.0,Delivered,Card
+40,44,20,2025-01-23,2,0.0,Delivered,Card
+41,109,17,2025-01-24,2,0.0,Delivered,Net Banking
+42,31,14,2025-01-25,2,0.0,Delivered,Card
+43,68,5,2025-01-26,1,0.0,Delivered,Card
+44,105,19,2025-01-28,1,0.15,Delivered,UPI
+45,43,17,2025-01-28,3,0.0,Delivered,Cash on Delivery
+46,1,15,2025-01-28,4,0.05,Delivered,Card
+47,76,20,2025-01-29,6,0.0,Delivered,UPI
+48,2,14,2025-01-29,3,0.05,Delivered,Net Banking
+49,61,12,2025-01-29,2,0.2,Shipped,Card
+50,111,6,2025-01-29,1,0.05,Delivered,UPI
+51,41,4,2025-01-30,1,0.05,Shipped,Card
+52,109,6,2025-01-30,2,0.2,Delivered,UPI
+53,72,19,2025-01-30,1,0.15,Shipped,Net Banking
+54,28,17,2025-01-31,1,0.1,Delivered,Net Banking
+55,2,7,2025-02-01,1,0.1,Delivered,Net Banking
+56,108,7,2025-02-01,1,0.1,Delivered,Cash on Delivery
+57,81,13,2025-02-02,2,0.05,Delivered,UPI
+58,50,16,2025-02-03,1,0.05,Delivered,Card
+59,10,1,2025-02-03,2,0.1,Delivered,Cash on Delivery
+60,117,15,2025-02-03,1,0.05,Delivered,Net Banking
+61,32,15,2025-02-03,1,0.0,Delivered,UPI
+62,70,9,2025-02-03,1,0.1,Cancelled,Net Banking
+63,109,4,2025-02-03,2,0.0,Delivered,Card
+64,28,20,2025-02-03,1,0.05,Delivered,Net Banking
+65,85,16,2025-02-04,1,0.05,Delivered,Cash on Delivery
+66,15,14,2025-02-04,1,0.15,Returned,Cash on Delivery
+67,46,14,2025-02-05,1,0.05,Delivered,Net Banking
+68,39,4,2025-02-05,1,0.05,Delivered,UPI
+69,91,1,2025-02-05,2,0.2,Delivered,Net Banking
+70,57,16,2025-02-06,2,0.15,Delivered,Card
+71,66,17,2025-02-06,2,0.15,Delivered,Cash on Delivery
+72,105,19,2025-02-06,1,0.0,Delivered,Net Banking
+73,90,1,2025-02-07,3,0.05,Delivered,UPI
+74,75,19,2025-02-07,1,0.1,Delivered,UPI
+75,120,12,2025-02-07,2,0.0,Delivered,Cash on Delivery
+76,116,5,2025-02-07,1,0.05,Delivered,Net Banking
+77,5,4,2025-02-07,1,0.15,Delivered,Card
+78,65,14,2025-02-08,1,0.1,Delivered,Net Banking
+79,110,1,2025-02-08,1,0.1,Delivered,Cash on Delivery
+80,44,1,2025-02-08,1,0.05,Delivered,UPI
+81,36,3,2025-02-09,1,0.0,Delivered,UPI
+82,34,3,2025-02-09,1,0.2,Delivered,Cash on Delivery
+83,90,9,2025-02-10,7,0.1,Returned,Cash on Delivery
+84,71,18,2025-02-10,1,0.15,Delivered,Card
+85,2,5,2025-02-11,1,0.05,Delivered,UPI
+86,4,15,2025-02-11,1,0.1,Delivered,Net Banking
+87,120,7,2025-02-13,1,0.2,Delivered,UPI
+88,19,8,2025-02-13,1,0.0,Delivered,UPI
+89,118,12,2025-02-14,1,0.0,Delivered,UPI
+90,120,18,2025-02-14,1,0.0,Delivered,Cash on Delivery
+91,114,16,2025-02-14,1,0.15,Delivered,Cash on Delivery
+92,70,3,2025-02-14,1,0.05,Delivered,Cash on Delivery
+93,25,18,2025-02-15,2,0.05,Delivered,Cash on Delivery
+94,4,4,2025-02-17,3,0.0,Delivered,Net Banking
+95,4,7,2025-02-18,2,0.0,Delivered,Net Banking
+96,6,19,2025-02-19,1,0.05,Delivered,UPI
+97,34,13,2025-02-19,2,0.0,Delivered,Net Banking
+98,99,16,2025-02-20,2,0.1,Shipped,Cash on Delivery
+99,41,20,2025-02-20,2,0.0,Delivered,Cash on Delivery
+100,66,13,2025-02-21,1,0.05,Delivered,Card
+101,47,10,2025-02-22,2,0.0,Delivered,UPI
+102,88,2,2025-02-22,1,0.05,Shipped,Cash on Delivery
+103,104,14,2025-02-22,1,0.05,Delivered,UPI
+104,21,15,2025-02-23,1,0.1,Delivered,Cash on Delivery
+105,66,9,2025-02-23,1,0.0,Shipped,UPI
+106,88,4,2025-02-23,3,0.0,Delivered,Card
+107,45,12,2025-02-24,4,0.15,Delivered,Cash on Delivery
+108,46,8,2025-02-24,1,0.1,Delivered,Net Banking
+109,103,1,2025-02-25,1,0.0,Cancelled,Card
+110,110,17,2025-02-25,2,0.1,Delivered,UPI
+111,67,20,2025-02-25,2,0.2,Delivered,UPI
+112,63,11,2025-02-25,1,0.05,Delivered,Cash on Delivery
+113,71,17,2025-02-26,1,0.05,Delivered,Card
+114,113,12,2025-02-27,2,0.0,Delivered,Cash on Delivery
+115,53,14,2025-02-27,1,0.1,Delivered,UPI
+116,23,5,2025-02-27,1,0.0,Delivered,UPI
+117,57,14,2025-02-27,1,0.0,Delivered,Net Banking
+118,31,16,2025-02-27,1,0.0,Delivered,Card
+119,4,12,2025-02-27,6,0.1,Returned,Net Banking
+120,17,9,2025-02-28,1,0.1,Shipped,Cash on Delivery
+121,17,4,2025-02-28,3,0.1,Delivered,Cash on Delivery
+122,109,17,2025-02-28,3,0.2,Delivered,Net Banking
+123,7,11,2025-03-01,4,0.1,Delivered,UPI
+124,5,10,2025-03-03,2,0.2,Delivered,Net Banking
+125,117,4,2025-03-03,1,0.1,Cancelled,Cash on Delivery
+126,75,9,2025-03-03,3,0.2,Delivered,Cash on Delivery
+127,103,13,2025-03-03,1,0.0,Delivered,UPI
+128,46,14,2025-03-03,1,0.1,Shipped,Card
+129,70,18,2025-03-03,2,0.0,Delivered,Net Banking
+130,37,19,2025-03-04,1,0.1,Delivered,Card
+131,32,5,2025-03-04,1,0.0,Delivered,Card
+132,1,1,2025-03-05,3,0.1,Returned,UPI
+133,120,13,2025-03-05,1,0.1,Delivered,Card
+134,84,11,2025-03-06,2,0.0,Delivered,UPI
+135,120,20,2025-03-06,1,0.0,Delivered,Card
+136,36,6,2025-03-06,2,0.0,Delivered,UPI
+137,25,11,2025-03-06,2,0.1,Delivered,UPI
+138,15,17,2025-03-06,1,0.05,Delivered,Cash on Delivery
+139,17,12,2025-03-07,2,0.05,Cancelled,Net Banking
+140,71,9,2025-03-07,6,0.0,Delivered,Card
+141,111,10,2025-03-08,1,0.2,Delivered,Card
+142,93,13,2025-03-08,1,0.15,Delivered,Cash on Delivery
+143,103,7,2025-03-08,1,0.0,Cancelled,Card
+144,17,9,2025-03-08,1,0.05,Delivered,Card
+145,59,18,2025-03-10,1,0.0,Delivered,Cash on Delivery
+146,1,7,2025-03-10,3,0.0,Delivered,UPI
+147,10,10,2025-03-11,2,0.0,Delivered,Card
+148,46,16,2025-03-11,2,0.05,Delivered,UPI
+149,105,8,2025-03-11,1,0.1,Cancelled,Cash on Delivery
+150,81,19,2025-03-12,3,0.05,Delivered,UPI
+151,54,13,2025-03-12,1,0.05,Delivered,UPI
+152,66,16,2025-03-13,1,0.1,Delivered,Net Banking
+153,3,18,2025-03-15,6,0.15,Delivered,Card
+154,73,8,2025-03-15,2,0.15,Delivered,UPI
+155,53,1,2025-03-17,1,0.0,Delivered,Card
+156,114,10,2025-03-18,2,0.2,Delivered,Card
+157,46,7,2025-03-18,1,0.0,Delivered,Card
+158,97,14,2025-03-19,2,0.0,Delivered,Net Banking
+159,9,19,2025-03-19,1,0.0,Delivered,Card
+160,59,12,2025-03-19,4,0.0,Delivered,UPI
+161,17,9,2025-03-20,1,0.2,Cancelled,Cash on Delivery
+162,79,15,2025-03-20,2,0.0,Delivered,UPI
+163,98,12,2025-03-21,4,0.2,Delivered,UPI
+164,53,6,2025-03-21,2,0.1,Delivered,UPI
+165,22,5,2025-03-22,3,0.1,Delivered,Cash on Delivery
+166,88,7,2025-03-22,1,0.0,Shipped,Net Banking
+167,78,8,2025-03-23,2,0.0,Delivered,Card
+168,24,16,2025-03-24,7,0.2,Delivered,Cash on Delivery
+169,112,8,2025-03-24,1,0.0,Cancelled,Cash on Delivery
+170,69,18,2025-03-24,1,0.05,Delivered,UPI
+171,78,7,2025-03-25,1,0.0,Shipped,Cash on Delivery
+172,117,7,2025-03-26,2,0.1,Delivered,UPI
+173,101,17,2025-03-27,1,0.0,Delivered,Net Banking
+174,1,9,2025-03-28,1,0.15,Delivered,Cash on Delivery
+175,117,15,2025-03-29,1,0.2,Shipped,Cash on Delivery
+176,79,11,2025-03-29,1,0.0,Delivered,Card
+177,62,8,2025-03-30,1,0.1,Delivered,Cash on Delivery
+178,98,9,2025-03-30,3,0.0,Delivered,Net Banking
+179,17,6,2025-03-30,2,0.15,Delivered,Card
+180,18,9,2025-03-30,2,0.1,Delivered,UPI
+181,71,1,2025-04-01,3,0.05,Delivered,Net Banking
+182,120,19,2025-04-02,2,0.15,Delivered,Net Banking
+183,99,8,2025-04-02,3,0.1,Delivered,Net Banking
+184,57,2,2025-04-03,4,0.05,Delivered,Card
+185,50,19,2025-04-03,5,0.15,Cancelled,Card
+186,58,9,2025-04-04,1,0.0,Delivered,Card
+187,83,5,2025-04-04,1,0.0,Delivered,Card
+188,45,4,2025-04-04,3,0.05,Cancelled,Net Banking
+189,77,16,2025-04-06,2,0.05,Delivered,Card
+190,23,3,2025-04-06,1,0.1,Delivered,Card
+191,2,18,2025-04-07,2,0.15,Delivered,Card
+192,19,4,2025-04-08,1,0.0,Delivered,Net Banking
+193,40,3,2025-04-08,1,0.0,Delivered,Cash on Delivery
+194,107,10,2025-04-08,1,0.0,Shipped,Cash on Delivery
+195,106,1,2025-04-09,1,0.2,Delivered,Cash on Delivery
+196,45,13,2025-04-10,2,0.0,Delivered,Net Banking
+197,41,19,2025-04-10,3,0.05,Delivered,Cash on Delivery
+198,107,15,2025-04-11,1,0.0,Shipped,Cash on Delivery
+199,110,9,2025-04-11,1,0.0,Delivered,Card
+200,94,15,2025-04-11,2,0.0,Delivered,Net Banking
+201,44,14,2025-04-12,1,0.15,Delivered,Net Banking
+202,15,20,2025-04-12,4,0.05,Delivered,Card
+203,22,17,2025-04-13,1,0.05,Delivered,Card
+204,85,4,2025-04-13,3,0.0,Cancelled,Card
+205,114,6,2025-04-14,1,0.1,Shipped,Net Banking
+206,1,8,2025-04-14,1,0.15,Delivered,Card
+207,92,17,2025-04-15,1,0.1,Delivered,UPI
+208,118,8,2025-04-15,2,0.05,Delivered,Net Banking
+209,118,4,2025-04-16,1,0.05,Shipped,Card
+210,109,5,2025-04-16,3,0.05,Delivered,Net Banking
+211,110,14,2025-04-16,1,0.0,Delivered,Cash on Delivery
+212,45,15,2025-04-17,1,0.0,Shipped,UPI
+213,52,19,2025-04-18,1,0.2,Delivered,Net Banking
+214,3,5,2025-04-18,2,0.1,Delivered,Net Banking
+215,21,6,2025-04-19,1,0.1,Shipped,Net Banking
+216,100,8,2025-04-19,6,0.05,Delivered,Net Banking
+217,39,10,2025-04-19,1,0.15,Delivered,Card
+218,12,7,2025-04-20,1,0.0,Delivered,Cash on Delivery
+219,94,5,2025-04-20,3,0.0,Delivered,Net Banking
+220,58,2,2025-04-20,3,0.0,Cancelled,UPI
+221,71,3,2025-04-21,1,0.0,Delivered,Card
+222,103,15,2025-04-21,3,0.0,Delivered,Net Banking
+223,41,12,2025-04-21,1,0.05,Delivered,Cash on Delivery
+224,115,5,2025-04-22,3,0.15,Delivered,UPI
+225,40,6,2025-04-22,2,0.05,Delivered,Cash on Delivery
+226,89,17,2025-04-23,7,0.05,Delivered,Card
+227,17,3,2025-04-24,1,0.0,Delivered,UPI
+228,113,16,2025-04-24,2,0.15,Delivered,Cash on Delivery
+229,80,8,2025-04-24,1,0.05,Delivered,UPI
+230,93,18,2025-04-24,1,0.0,Cancelled,Cash on Delivery
+231,3,3,2025-04-25,1,0.0,Delivered,UPI
+232,57,20,2025-04-25,1,0.15,Delivered,Card
+233,39,11,2025-04-25,1,0.0,Delivered,Card
+234,34,11,2025-04-25,1,0.1,Delivered,Net Banking
+235,77,7,2025-04-26,1,0.0,Delivered,Card
+236,102,2,2025-04-26,1,0.0,Returned,Card
+237,30,9,2025-04-27,2,0.1,Delivered,UPI
+238,98,18,2025-04-27,2,0.0,Delivered,Net Banking
+239,58,13,2025-04-29,2,0.05,Delivered,Cash on Delivery
+240,95,12,2025-04-30,1,0.0,Shipped,UPI
+241,104,20,2025-04-30,3,0.0,Delivered,Cash on Delivery
+242,102,7,2025-04-30,1,0.1,Delivered,Net Banking
+243,8,3,2025-04-30,1,0.05,Delivered,Card
+244,45,18,2025-04-30,2,0.05,Cancelled,Cash on Delivery
+245,104,4,2025-05-01,1,0.1,Delivered,UPI
+246,45,17,2025-05-01,4,0.0,Shipped,Net Banking
+247,117,13,2025-05-01,3,0.05,Delivered,Card
+248,109,19,2025-05-02,2,0.0,Delivered,Net Banking
+249,59,8,2025-05-02,1,0.15,Delivered,Card
+250,65,2,2025-05-03,1,0.05,Returned,Cash on Delivery
+251,98,11,2025-05-03,1,0.0,Shipped,Cash on Delivery
+252,27,20,2025-05-03,1,0.05,Delivered,Cash on Delivery
+253,60,15,2025-05-03,2,0.2,Delivered,Net Banking
+254,60,20,2025-05-04,3,0.2,Delivered,UPI
+255,45,12,2025-05-04,3,0.0,Delivered,UPI
+256,46,15,2025-05-04,5,0.2,Shipped,Cash on Delivery
+257,113,19,2025-05-05,1,0.0,Delivered,Card
+258,22,6,2025-05-06,1,0.0,Delivered,Cash on Delivery
+259,78,3,2025-05-06,1,0.15,Delivered,Net Banking
+260,82,8,2025-05-06,2,0.1,Delivered,Card
+261,62,18,2025-05-06,1,0.0,Delivered,Cash on Delivery
+262,13,13,2025-05-06,1,0.05,Delivered,Net Banking
+263,53,9,2025-05-07,1,0.0,Delivered,UPI
+264,55,2,2025-05-07,1,0.05,Delivered,Cash on Delivery
+265,22,16,2025-05-07,3,0.1,Delivered,Cash on Delivery
+266,88,1,2025-05-08,1,0.05,Delivered,Net Banking
+267,4,4,2025-05-08,1,0.05,Delivered,Card
+268,24,1,2025-05-09,3,0.05,Delivered,UPI
+269,43,12,2025-05-09,2,0.05,Cancelled,Net Banking
+270,72,18,2025-05-09,1,0.0,Delivered,UPI
+271,13,17,2025-05-09,1,0.1,Delivered,Net Banking
+272,114,12,2025-05-09,1,0.05,Shipped,Card
+273,51,20,2025-05-10,8,0.0,Cancelled,UPI
+274,24,13,2025-05-10,2,0.05,Delivered,UPI
+275,33,8,2025-05-10,1,0.05,Cancelled,Card
+276,66,4,2025-05-10,1,0.0,Delivered,Net Banking
+277,43,19,2025-05-10,1,0.0,Delivered,Cash on Delivery
+278,36,7,2025-05-11,1,0.05,Delivered,Net Banking
+279,120,8,2025-05-12,1,0.0,Shipped,Cash on Delivery
+280,19,1,2025-05-12,1,0.0,Delivered,UPI
+281,115,19,2025-05-13,2,0.05,Delivered,Card
+282,117,12,2025-05-15,2,0.1,Delivered,Card
+283,105,2,2025-05-15,1,0.15,Delivered,UPI
+284,33,1,2025-05-15,2,0.05,Delivered,UPI
+285,46,15,2025-05-15,1,0.15,Delivered,UPI
+286,32,18,2025-05-15,2,0.0,Delivered,Cash on Delivery
+287,106,6,2025-05-15,3,0.0,Delivered,Card
+288,79,3,2025-05-16,1,0.15,Delivered,Net Banking
+289,108,8,2025-05-16,3,0.1,Shipped,Cash on Delivery
+290,39,15,2025-05-17,1,0.2,Delivered,Card
+291,110,7,2025-05-17,2,0.15,Delivered,UPI
+292,105,12,2025-05-18,1,0.1,Delivered,Card
+293,81,19,2025-05-18,1,0.0,Delivered,Card
+294,95,13,2025-05-18,3,0.2,Delivered,Cash on Delivery
+295,118,12,2025-05-19,1,0.0,Delivered,UPI
+296,16,13,2025-05-19,1,0.0,Delivered,Cash on Delivery
+297,83,7,2025-05-19,1,0.1,Delivered,Cash on Delivery
+298,10,9,2025-05-19,1,0.05,Delivered,UPI
+299,51,4,2025-05-19,2,0.05,Delivered,UPI
+300,15,6,2025-05-20,2,0.0,Delivered,Net Banking
+301,16,7,2025-05-20,1,0.0,Cancelled,Card
+302,45,9,2025-05-21,1,0.05,Delivered,Net Banking
+303,117,1,2025-05-21,3,0.05,Delivered,UPI
+304,32,9,2025-05-21,4,0.0,Shipped,Cash on Delivery
+305,58,18,2025-05-22,1,0.0,Delivered,UPI
+306,60,9,2025-05-22,1,0.0,Delivered,Cash on Delivery
+307,51,2,2025-05-23,2,0.15,Delivered,Card
+308,95,6,2025-05-25,1,0.0,Delivered,Cash on Delivery
+309,94,20,2025-05-25,2,0.1,Delivered,Card
+310,117,5,2025-05-25,1,0.05,Delivered,Cash on Delivery
+311,94,19,2025-05-26,2,0.0,Delivered,Cash on Delivery
+312,74,6,2025-05-26,1,0.0,Delivered,Cash on Delivery
+313,80,20,2025-05-26,2,0.05,Cancelled,Cash on Delivery
+314,61,17,2025-05-27,3,0.15,Delivered,Net Banking
+315,10,8,2025-05-28,2,0.0,Delivered,Net Banking
+316,51,16,2025-05-28,1,0.15,Shipped,Net Banking
+317,51,2,2025-05-28,1,0.0,Delivered,Card
+318,67,6,2025-05-28,2,0.05,Cancelled,UPI
+319,12,8,2025-05-28,3,0.05,Delivered,Cash on Delivery
+320,89,11,2025-05-29,1,0.1,Delivered,Cash on Delivery
+321,77,5,2025-05-29,1,0.1,Delivered,Net Banking
+322,118,5,2025-05-29,2,0.0,Delivered,Net Banking
+323,56,14,2025-05-29,1,0.2,Cancelled,UPI
+324,13,13,2025-05-30,2,0.1,Delivered,Card
+325,120,17,2025-06-01,1,0.15,Delivered,UPI
+326,68,13,2025-06-01,3,0.0,Delivered,UPI
+327,1,19,2025-06-01,4,0.0,Delivered,Cash on Delivery
+328,52,15,2025-06-01,2,0.0,Delivered,Net Banking
+329,90,4,2025-06-01,8,0.15,Delivered,UPI
+330,34,18,2025-06-02,1,0.05,Delivered,Card
+331,62,19,2025-06-02,5,0.05,Delivered,Cash on Delivery
+332,105,8,2025-06-02,3,0.05,Delivered,Net Banking
+333,100,4,2025-06-03,1,0.0,Shipped,Cash on Delivery
+334,111,11,2025-06-03,2,0.15,Delivered,Cash on Delivery
+335,52,17,2025-06-03,1,0.1,Delivered,Net Banking
+336,115,16,2025-06-03,1,0.05,Delivered,Net Banking
+337,114,16,2025-06-03,1,0.05,Cancelled,Net Banking
+338,80,9,2025-06-04,1,0.1,Delivered,Net Banking
+339,82,10,2025-06-04,1,0.15,Delivered,Card
+340,116,6,2025-06-05,1,0.1,Delivered,Net Banking
+341,78,2,2025-06-05,1,0.2,Delivered,UPI
+342,62,17,2025-06-05,1,0.2,Delivered,Net Banking
+343,103,15,2025-06-06,1,0.0,Delivered,UPI
+344,28,3,2025-06-06,1,0.15,Delivered,Card
+345,105,16,2025-06-07,1,0.0,Delivered,Cash on Delivery
+346,51,2,2025-06-07,4,0.05,Delivered,Cash on Delivery
+347,114,4,2025-06-07,1,0.1,Cancelled,Cash on Delivery
+348,120,8,2025-06-07,1,0.0,Shipped,UPI
+349,46,18,2025-06-07,4,0.1,Delivered,Card
+350,110,18,2025-06-08,1,0.15,Delivered,Cash on Delivery
+351,92,16,2025-06-08,1,0.0,Delivered,Cash on Delivery
+352,56,8,2025-06-08,1,0.1,Delivered,Card
+353,43,15,2025-06-09,1,0.05,Delivered,UPI
+354,57,11,2025-06-10,1,0.15,Returned,Cash on Delivery
+355,13,7,2025-06-10,5,0.0,Delivered,UPI
+356,115,7,2025-06-10,2,0.1,Cancelled,Cash on Delivery
+357,66,5,2025-06-11,1,0.05,Delivered,Cash on Delivery
+358,54,13,2025-06-13,1,0.05,Delivered,Cash on Delivery
+359,65,15,2025-06-14,2,0.1,Cancelled,UPI
+360,45,4,2025-06-14,2,0.1,Delivered,UPI
+361,106,6,2025-06-16,2,0.0,Shipped,Card
+362,48,1,2025-06-16,2,0.0,Delivered,UPI
+363,6,18,2025-06-18,2,0.0,Delivered,Net Banking
+364,63,20,2025-06-18,2,0.05,Delivered,UPI
+365,115,7,2025-06-18,2,0.15,Delivered,UPI
+366,13,3,2025-06-19,1,0.05,Shipped,Net Banking
+367,34,15,2025-06-19,1,0.05,Delivered,Card
+368,23,19,2025-06-20,1,0.1,Delivered,Net Banking
+369,66,18,2025-06-20,2,0.05,Delivered,Cash on Delivery
+370,112,5,2025-06-20,1,0.1,Delivered,Cash on Delivery
+371,36,4,2025-06-21,1,0.1,Shipped,UPI
+372,27,7,2025-06-21,5,0.0,Delivered,UPI
+373,56,1,2025-06-21,1,0.0,Delivered,Net Banking
+374,54,11,2025-06-22,1,0.2,Shipped,Cash on Delivery
+375,12,5,2025-06-22,3,0.1,Delivered,Cash on Delivery
+376,103,14,2025-06-22,6,0.0,Delivered,Net Banking
+377,28,19,2025-06-22,2,0.1,Delivered,Cash on Delivery
+378,13,18,2025-06-23,1,0.1,Delivered,UPI
+379,61,12,2025-06-23,3,0.05,Delivered,Net Banking
+380,113,14,2025-06-23,1,0.0,Delivered,UPI
+381,46,15,2025-06-23,2,0.05,Cancelled,Cash on Delivery
+382,76,12,2025-06-24,1,0.2,Delivered,Card
+383,74,20,2025-06-25,1,0.0,Delivered,Cash on Delivery
+384,88,6,2025-06-25,1,0.1,Cancelled,UPI
+385,117,6,2025-06-25,1,0.05,Delivered,Net Banking
+386,115,7,2025-06-25,2,0.0,Delivered,UPI
+387,101,8,2025-06-25,1,0.2,Delivered,Card
+388,54,8,2025-06-26,1,0.05,Delivered,UPI
+389,94,17,2025-06-26,1,0.05,Delivered,Card
+390,104,17,2025-06-27,2,0.2,Cancelled,Card
+391,111,5,2025-06-27,1,0.05,Returned,Card
+392,82,2,2025-06-28,1,0.2,Delivered,Cash on Delivery
+393,106,15,2025-06-28,1,0.15,Delivered,Card
+394,10,1,2025-06-28,5,0.2,Shipped,Net Banking
+395,101,15,2025-06-29,1,0.2,Delivered,Card
+396,35,18,2025-06-30,1,0.2,Delivered,Net Banking
+397,34,12,2025-07-02,1,0.1,Delivered,Net Banking
+398,10,20,2025-07-02,1,0.05,Delivered,UPI
+399,112,6,2025-07-02,1,0.05,Cancelled,UPI
+400,63,10,2025-07-03,1,0.0,Delivered,UPI
+401,8,15,2025-07-04,1,0.0,Delivered,Net Banking
+402,22,1,2025-07-04,1,0.2,Delivered,Net Banking
+403,12,8,2025-07-04,2,0.05,Delivered,Card
+404,12,13,2025-07-04,1,0.0,Delivered,Cash on Delivery
+405,10,17,2025-07-04,1,0.15,Delivered,Cash on Delivery
+406,33,6,2025-07-05,1,0.1,Delivered,Card
+407,15,14,2025-07-06,1,0.2,Delivered,Cash on Delivery
+408,90,3,2025-07-06,3,0.1,Delivered,Card
+409,115,11,2025-07-07,1,0.1,Returned,Net Banking
+410,52,12,2025-07-08,3,0.1,Delivered,UPI
+411,51,16,2025-07-08,1,0.0,Delivered,UPI
+412,111,11,2025-07-08,4,0.1,Delivered,Cash on Delivery
+413,107,20,2025-07-08,3,0.05,Delivered,Card
+414,114,11,2025-07-09,4,0.1,Delivered,Cash on Delivery
+415,112,19,2025-07-09,1,0.0,Delivered,UPI
+416,120,14,2025-07-09,1,0.1,Shipped,Card
+417,36,5,2025-07-10,1,0.05,Delivered,Net Banking
+418,34,10,2025-07-11,1,0.05,Shipped,UPI
+419,39,5,2025-07-12,2,0.05,Delivered,Cash on Delivery
+420,113,8,2025-07-12,4,0.05,Delivered,Card
+421,88,19,2025-07-12,1,0.05,Delivered,Card
+422,62,6,2025-07-13,1,0.1,Shipped,UPI
+423,40,14,2025-07-13,1,0.15,Delivered,Net Banking
+424,57,6,2025-07-13,2,0.15,Delivered,Net Banking
+425,3,18,2025-07-14,1,0.1,Delivered,Card
+426,82,10,2025-07-14,1,0.0,Returned,Card
+427,111,11,2025-07-15,1,0.0,Delivered,Net Banking
+428,61,14,2025-07-15,3,0.05,Cancelled,Net Banking
+429,108,9,2025-07-15,1,0.0,Delivered,Card
+430,118,10,2025-07-16,1,0.0,Delivered,Card
+431,107,17,2025-07-16,2,0.0,Delivered,Cash on Delivery
+432,116,6,2025-07-16,1,0.1,Delivered,Cash on Delivery
+433,94,10,2025-07-17,2,0.05,Delivered,Net Banking
+434,29,6,2025-07-17,1,0.0,Delivered,Cash on Delivery
+435,2,8,2025-07-18,1,0.0,Shipped,Net Banking
+436,27,3,2025-07-18,5,0.05,Delivered,Cash on Delivery
+437,57,17,2025-07-18,1,0.05,Delivered,Card
+438,65,10,2025-07-18,2,0.1,Delivered,Card
+439,8,3,2025-07-18,1,0.1,Returned,UPI
+440,49,9,2025-07-19,3,0.1,Delivered,UPI
+441,62,3,2025-07-19,1,0.05,Delivered,Cash on Delivery
+442,33,9,2025-07-20,1,0.0,Delivered,Cash on Delivery
+443,105,15,2025-07-20,1,0.15,Delivered,UPI
+444,22,3,2025-07-20,4,0.1,Delivered,UPI
+445,41,14,2025-07-21,2,0.0,Delivered,Net Banking
+446,1,10,2025-07-21,1,0.05,Cancelled,UPI
+447,80,2,2025-07-21,2,0.0,Delivered,UPI
+448,33,13,2025-07-22,1,0.05,Shipped,UPI
+449,71,20,2025-07-22,1,0.2,Delivered,Card
+450,47,7,2025-07-22,2,0.1,Delivered,Net Banking
+451,18,17,2025-07-23,1,0.05,Delivered,Card
+452,114,16,2025-07-23,1,0.0,Delivered,UPI
+453,114,11,2025-07-23,1,0.2,Delivered,Card
+454,22,9,2025-07-24,1,0.0,Delivered,UPI
+455,104,6,2025-07-24,1,0.0,Delivered,UPI
+456,22,14,2025-07-25,1,0.05,Returned,UPI
+457,60,5,2025-07-27,2,0.2,Delivered,Card
+458,75,3,2025-07-27,1,0.0,Delivered,Cash on Delivery
+459,88,19,2025-07-27,3,0.0,Delivered,Net Banking
+460,45,5,2025-07-27,1,0.2,Delivered,Card
+461,92,10,2025-07-27,1,0.0,Delivered,UPI
+462,74,4,2025-07-27,1,0.0,Shipped,Net Banking
+463,37,16,2025-07-28,2,0.15,Delivered,UPI
+464,46,18,2025-07-29,2,0.0,Delivered,Cash on Delivery
+465,9,15,2025-07-29,1,0.05,Delivered,Card
+466,17,3,2025-07-29,1,0.05,Delivered,Net Banking
+467,104,18,2025-07-30,1,0.2,Delivered,Net Banking
+468,32,4,2025-07-31,2,0.1,Delivered,Net Banking
+469,22,1,2025-07-31,1,0.1,Delivered,UPI
+470,120,4,2025-07-31,1,0.05,Cancelled,Card
+471,72,3,2025-07-31,7,0.0,Delivered,Net Banking
+472,79,13,2025-07-31,2,0.1,Delivered,Cash on Delivery
+473,1,20,2025-08-01,1,0.15,Delivered,UPI
+474,91,5,2025-08-02,2,0.1,Shipped,Net Banking
+475,81,17,2025-08-02,1,0.15,Delivered,Card
+476,69,7,2025-08-03,1,0.05,Delivered,Cash on Delivery
+477,90,4,2025-08-03,1,0.15,Delivered,Cash on Delivery
+478,4,19,2025-08-03,1,0.15,Delivered,Net Banking
+479,113,8,2025-08-04,5,0.0,Delivered,Cash on Delivery
+480,33,5,2025-08-04,1,0.15,Delivered,UPI
+481,22,18,2025-08-04,1,0.2,Shipped,Cash on Delivery
+482,9,1,2025-08-04,2,0.0,Delivered,UPI
+483,93,18,2025-08-06,2,0.05,Delivered,Net Banking
+484,80,12,2025-08-07,3,0.0,Delivered,Cash on Delivery
+485,95,13,2025-08-07,1,0.0,Delivered,Net Banking
+486,115,8,2025-08-08,1,0.05,Delivered,UPI
+487,85,1,2025-08-08,1,0.15,Delivered,Cash on Delivery
+488,50,1,2025-08-09,2,0.2,Delivered,Cash on Delivery
+489,59,1,2025-08-09,3,0.05,Delivered,UPI
+490,114,6,2025-08-10,1,0.15,Delivered,Cash on Delivery
+491,32,14,2025-08-10,10,0.0,Delivered,UPI
+492,116,6,2025-08-11,3,0.1,Delivered,Cash on Delivery
+493,50,10,2025-08-11,1,0.2,Delivered,Cash on Delivery
+494,43,7,2025-08-11,1,0.0,Shipped,Cash on Delivery
+495,87,9,2025-08-11,1,0.15,Shipped,Card
+496,86,3,2025-08-11,1,0.1,Delivered,Card
+497,54,7,2025-08-12,3,0.0,Delivered,Card
+498,98,3,2025-08-12,1,0.2,Cancelled,Card
+499,91,17,2025-08-12,1,0.15,Shipped,Net Banking
+500,52,2,2025-08-14,3,0.15,Delivered,Card
+501,120,14,2025-08-15,2,0.0,Delivered,UPI
+502,115,3,2025-08-15,1,0.05,Delivered,UPI
+503,25,17,2025-08-16,3,0.0,Delivered,Cash on Delivery
+504,75,3,2025-08-18,1,0.1,Delivered,Card
+505,43,3,2025-08-18,1,0.05,Delivered,Cash on Delivery
+506,25,2,2025-08-20,2,0.05,Delivered,Net Banking
+507,115,15,2025-08-20,1,0.0,Delivered,Net Banking
+508,42,4,2025-08-20,1,0.2,Delivered,Net Banking
+509,72,19,2025-08-20,2,0.05,Delivered,Card
+510,72,4,2025-08-23,2,0.1,Cancelled,Net Banking
+511,4,14,2025-08-23,1,0.0,Delivered,UPI
+512,28,20,2025-08-24,1,0.05,Delivered,Net Banking
+513,92,19,2025-08-24,1,0.15,Delivered,Card
+514,7,3,2025-08-24,2,0.2,Delivered,Cash on Delivery
+515,39,15,2025-08-25,1,0.0,Shipped,Net Banking
+516,9,13,2025-08-25,1,0.0,Delivered,Cash on Delivery
+517,93,13,2025-08-25,1,0.1,Delivered,Card
+518,115,14,2025-08-25,2,0.2,Delivered,Cash on Delivery
+519,71,5,2025-08-26,1,0.0,Delivered,UPI
+520,85,2,2025-08-26,2,0.0,Delivered,Card
+521,80,15,2025-08-26,1,0.1,Delivered,UPI
+522,120,16,2025-08-28,4,0.0,Returned,Cash on Delivery
+523,82,18,2025-08-28,1,0.0,Delivered,UPI
+524,120,15,2025-08-29,1,0.0,Delivered,Card
+525,101,17,2025-08-29,3,0.0,Delivered,UPI
+526,22,17,2025-08-31,3,0.05,Delivered,Card
+527,39,13,2025-08-31,1,0.15,Delivered,Net Banking
+528,46,15,2025-09-01,1,0.05,Delivered,Net Banking
+529,81,7,2025-09-01,2,0.15,Delivered,Cash on Delivery
+530,12,16,2025-09-01,5,0.15,Delivered,Card
+531,42,7,2025-09-02,1,0.1,Delivered,Cash on Delivery
+532,48,18,2025-09-02,1,0.2,Cancelled,Net Banking
+533,17,9,2025-09-02,1,0.05,Delivered,UPI
+534,24,7,2025-09-03,1,0.0,Shipped,UPI
+535,47,8,2025-09-03,1,0.15,Delivered,UPI
+536,39,2,2025-09-03,2,0.0,Cancelled,Net Banking
+537,47,16,2025-09-04,2,0.0,Delivered,Net Banking
+538,7,18,2025-09-04,1,0.0,Delivered,Cash on Delivery
+539,46,17,2025-09-06,1,0.0,Delivered,Cash on Delivery
+540,34,4,2025-09-06,2,0.15,Delivered,UPI
+541,1,17,2025-09-06,1,0.15,Delivered,UPI
+542,70,9,2025-09-07,1,0.05,Delivered,Card
+543,108,10,2025-09-07,1,0.05,Delivered,Card
+544,113,6,2025-09-07,1,0.15,Delivered,UPI
+545,53,20,2025-09-08,1,0.15,Delivered,Cash on Delivery
+546,120,20,2025-09-09,1,0.2,Delivered,Cash on Delivery
+547,60,4,2025-09-09,4,0.1,Delivered,Cash on Delivery
+548,25,18,2025-09-10,1,0.05,Delivered,Net Banking
+549,67,19,2025-09-10,4,0.0,Delivered,UPI
+550,114,14,2025-09-10,1,0.15,Delivered,Net Banking
+551,84,2,2025-09-11,1,0.0,Delivered,Card
+552,89,7,2025-09-11,1,0.05,Delivered,Cash on Delivery
+553,82,4,2025-09-11,2,0.0,Shipped,UPI
+554,46,16,2025-09-12,1,0.1,Delivered,Net Banking
+555,83,12,2025-09-12,1,0.1,Shipped,Cash on Delivery
+556,77,5,2025-09-13,2,0.15,Delivered,Cash on Delivery
+557,99,6,2025-09-13,1,0.1,Delivered,Net Banking
+558,51,11,2025-09-13,1,0.05,Delivered,Cash on Delivery
+559,25,10,2025-09-14,1,0.0,Delivered,Cash on Delivery
+560,1,6,2025-09-16,1,0.05,Delivered,Card
+561,79,17,2025-09-17,1,0.0,Delivered,Cash on Delivery
+562,104,17,2025-09-18,3,0.05,Delivered,UPI
+563,65,7,2025-09-18,1,0.0,Delivered,UPI
+564,47,3,2025-09-18,1,0.15,Delivered,UPI
+565,98,11,2025-09-19,1,0.1,Delivered,Cash on Delivery
+566,29,12,2025-09-20,3,0.0,Delivered,Card
+567,80,4,2025-09-20,2,0.05,Delivered,Cash on Delivery
+568,29,17,2025-09-20,2,0.0,Cancelled,Card
+569,32,14,2025-09-21,2,0.1,Delivered,Cash on Delivery
+570,81,19,2025-09-21,1,0.1,Delivered,UPI
+571,10,3,2025-09-21,2,0.0,Delivered,Cash on Delivery
+572,1,16,2025-09-21,2,0.1,Delivered,Cash on Delivery
+573,29,15,2025-09-21,3,0.0,Delivered,Cash on Delivery
+574,21,1,2025-09-23,4,0.15,Delivered,UPI
+575,67,19,2025-09-24,1,0.05,Delivered,Net Banking
+576,2,6,2025-09-24,2,0.2,Delivered,Cash on Delivery
+577,118,1,2025-09-24,1,0.1,Delivered,Cash on Delivery
+578,87,19,2025-09-24,1,0.05,Shipped,Card
+579,75,14,2025-09-24,2,0.05,Delivered,Net Banking
+580,68,18,2025-09-24,1,0.05,Returned,Cash on Delivery
+581,99,12,2025-09-25,1,0.1,Delivered,UPI
+582,19,9,2025-09-25,1,0.1,Shipped,Card
+583,101,17,2025-09-25,2,0.1,Delivered,Card
+584,108,17,2025-09-26,1,0.15,Delivered,Card
+585,15,9,2025-09-26,1,0.1,Delivered,Cash on Delivery
+586,59,12,2025-09-26,1,0.0,Delivered,Cash on Delivery
+587,53,7,2025-09-27,1,0.0,Returned,Net Banking
+588,93,9,2025-09-27,1,0.05,Delivered,Net Banking
+589,4,12,2025-09-27,1,0.15,Delivered,UPI
+590,48,5,2025-09-28,1,0.2,Delivered,Card
+591,16,15,2025-09-29,1,0.0,Shipped,Net Banking
+592,29,5,2025-09-30,1,0.0,Delivered,UPI
+593,107,8,2025-09-30,2,0.05,Delivered,Net Banking
+594,17,3,2025-10-02,3,0.05,Delivered,UPI
+595,114,18,2025-10-03,2,0.05,Delivered,Card
+596,104,20,2025-10-04,2,0.1,Delivered,Net Banking
+597,46,10,2025-10-04,1,0.1,Delivered,Net Banking
+598,87,9,2025-10-05,1,0.0,Delivered,Cash on Delivery
+599,12,20,2025-10-05,2,0.05,Delivered,Cash on Delivery
+600,36,14,2025-10-06,1,0.0,Delivered,Card
+601,59,2,2025-10-06,1,0.1,Delivered,Cash on Delivery
+602,52,3,2025-10-06,1,0.05,Delivered,UPI
+603,59,3,2025-10-06,2,0.05,Delivered,Card
+604,32,5,2025-10-06,1,0.0,Delivered,Card
+605,103,17,2025-10-06,1,0.05,Delivered,UPI
+606,41,16,2025-10-08,2,0.2,Shipped,UPI
+607,77,5,2025-10-08,4,0.0,Delivered,Cash on Delivery
+608,42,8,2025-10-08,2,0.05,Delivered,UPI
+609,21,18,2025-10-09,1,0.0,Returned,Net Banking
+610,65,4,2025-10-09,1,0.05,Delivered,Net Banking
+611,93,18,2025-10-10,1,0.15,Delivered,UPI
+612,115,19,2025-10-10,1,0.0,Delivered,Card
+613,71,4,2025-10-10,1,0.1,Delivered,UPI
+614,106,14,2025-10-10,1,0.05,Delivered,Net Banking
+615,12,8,2025-10-10,2,0.2,Delivered,Card
+616,53,9,2025-10-10,1,0.1,Delivered,UPI
+617,2,9,2025-10-11,1,0.1,Delivered,Cash on Delivery
+618,25,1,2025-10-11,2,0.0,Delivered,Cash on Delivery
+619,82,11,2025-10-11,2,0.1,Delivered,Cash on Delivery
+620,15,9,2025-10-11,5,0.15,Delivered,Net Banking
+621,75,1,2025-10-12,2,0.05,Delivered,Card
+622,93,2,2025-10-12,1,0.0,Delivered,Net Banking
+623,116,1,2025-10-13,2,0.0,Delivered,Cash on Delivery
+624,1,1,2025-10-13,4,0.1,Delivered,Card
+625,3,11,2025-10-14,2,0.05,Delivered,Card
+626,1,20,2025-10-14,3,0.0,Shipped,Net Banking
+627,57,19,2025-10-14,2,0.1,Delivered,Cash on Delivery
+628,22,1,2025-10-14,1,0.0,Delivered,Cash on Delivery
+629,94,3,2025-10-15,1,0.05,Delivered,Net Banking
+630,6,18,2025-10-16,3,0.0,Delivered,Cash on Delivery
+631,74,7,2025-10-16,1,0.1,Delivered,Card
+632,19,11,2025-10-16,1,0.05,Delivered,Net Banking
+633,92,20,2025-10-16,2,0.1,Delivered,Cash on Delivery
+634,69,15,2025-10-17,1,0.05,Delivered,UPI
+635,115,17,2025-10-18,1,0.15,Delivered,Net Banking
+636,35,10,2025-10-18,1,0.0,Cancelled,Cash on Delivery
+637,40,20,2025-10-19,1,0.05,Delivered,UPI
+638,2,20,2025-10-19,1,0.1,Shipped,Net Banking
+639,108,12,2025-10-20,1,0.0,Delivered,Cash on Delivery
+640,112,5,2025-10-23,1,0.15,Delivered,Cash on Delivery
+641,7,8,2025-10-23,1,0.1,Delivered,Net Banking
+642,11,4,2025-10-24,1,0.1,Delivered,Cash on Delivery
+643,39,18,2025-10-25,8,0.15,Delivered,Cash on Delivery
+644,15,10,2025-10-25,2,0.05,Delivered,Net Banking
+645,101,18,2025-10-25,1,0.15,Shipped,Cash on Delivery
+646,104,9,2025-10-26,2,0.0,Shipped,Cash on Delivery
+647,76,17,2025-10-26,2,0.1,Delivered,UPI
+648,1,11,2025-10-26,4,0.0,Cancelled,Cash on Delivery
+649,58,1,2025-10-27,3,0.0,Delivered,UPI
+650,76,17,2025-10-27,4,0.2,Delivered,Net Banking
+651,61,18,2025-10-28,2,0.0,Delivered,Net Banking
+652,117,11,2025-10-28,1,0.1,Delivered,Net Banking
+653,109,13,2025-10-28,2,0.15,Delivered,Card
+654,111,10,2025-10-29,5,0.1,Delivered,Card
+655,70,6,2025-10-29,1,0.0,Delivered,Net Banking
+656,47,7,2025-10-29,2,0.0,Delivered,Card
+657,51,8,2025-10-30,2,0.05,Delivered,Card
+658,119,11,2025-10-30,8,0.2,Delivered,UPI
+659,98,6,2025-10-31,1,0.0,Delivered,Card
+660,83,20,2025-11-01,1,0.15,Delivered,UPI
+661,109,7,2025-11-01,1,0.0,Delivered,Card
+662,99,10,2025-11-01,1,0.05,Delivered,UPI
+663,70,18,2025-11-01,1,0.0,Delivered,Card
+664,16,8,2025-11-02,2,0.1,Delivered,Net Banking
+665,46,3,2025-11-02,1,0.0,Delivered,Net Banking
+666,15,17,2025-11-03,3,0.1,Delivered,UPI
+667,118,5,2025-11-03,1,0.1,Cancelled,Card
+668,10,3,2025-11-04,2,0.0,Delivered,UPI
+669,94,16,2025-11-04,1,0.15,Delivered,Cash on Delivery
+670,97,4,2025-11-05,1,0.05,Delivered,Net Banking
+671,48,19,2025-11-05,1,0.0,Delivered,Net Banking
+672,28,19,2025-11-05,1,0.05,Delivered,UPI
+673,101,8,2025-11-05,1,0.1,Cancelled,Net Banking
+674,113,6,2025-11-05,1,0.15,Delivered,UPI
+675,50,8,2025-11-07,1,0.0,Cancelled,Net Banking
+676,36,16,2025-11-07,1,0.2,Delivered,UPI
+677,15,1,2025-11-07,1,0.15,Delivered,UPI
+678,43,2,2025-11-07,1,0.15,Delivered,Cash on Delivery
+679,84,13,2025-11-08,1,0.1,Delivered,UPI
+680,76,18,2025-11-08,1,0.05,Delivered,Net Banking
+681,11,3,2025-11-08,2,0.0,Delivered,Card
+682,84,20,2025-11-09,1,0.0,Delivered,UPI
+683,118,16,2025-11-09,3,0.2,Delivered,Card
+684,45,1,2025-11-10,1,0.0,Cancelled,Net Banking
+685,27,9,2025-11-10,3,0.05,Delivered,Net Banking
+686,66,17,2025-11-11,2,0.1,Delivered,Net Banking
+687,92,17,2025-11-11,4,0.1,Delivered,Card
+688,11,18,2025-11-11,1,0.05,Delivered,UPI
+689,27,19,2025-11-12,6,0.05,Delivered,Cash on Delivery
+690,74,6,2025-11-12,2,0.15,Returned,UPI
+691,34,4,2025-11-12,3,0.15,Cancelled,UPI
+692,116,17,2025-11-12,1,0.1,Shipped,UPI
+693,7,20,2025-11-13,1,0.0,Delivered,UPI
+694,41,10,2025-11-13,1,0.05,Delivered,UPI
+695,77,18,2025-11-13,1,0.1,Delivered,Cash on Delivery
+696,98,2,2025-11-13,2,0.15,Delivered,Card
+697,51,8,2025-11-13,1,0.0,Delivered,Card
+698,44,6,2025-11-13,3,0.0,Delivered,Card
+699,75,6,2025-11-14,1,0.0,Cancelled,UPI
+700,116,18,2025-11-14,1,0.15,Delivered,Net Banking
+701,81,14,2025-11-14,1,0.0,Shipped,Net Banking
+702,112,7,2025-11-14,5,0.05,Delivered,Cash on Delivery
+703,59,14,2025-11-14,1,0.05,Cancelled,Net Banking
+704,92,14,2025-11-15,2,0.0,Delivered,Net Banking
+705,1,12,2025-11-15,1,0.0,Delivered,Card
+706,46,4,2025-11-15,5,0.15,Delivered,Cash on Delivery
+707,60,19,2025-11-16,2,0.0,Cancelled,UPI
+708,8,16,2025-11-17,2,0.05,Delivered,Card
+709,6,19,2025-11-17,1,0.0,Delivered,UPI
+710,103,6,2025-11-18,1,0.0,Delivered,Cash on Delivery
+711,60,8,2025-11-18,1,0.0,Delivered,Net Banking
+712,57,7,2025-11-18,4,0.05,Delivered,Cash on Delivery
+713,68,9,2025-11-18,1,0.1,Delivered,Card
+714,27,15,2025-11-18,1,0.0,Delivered,UPI
+715,51,14,2025-11-19,2,0.05,Returned,Cash on Delivery
+716,54,12,2025-11-19,1,0.0,Delivered,Cash on Delivery
+717,46,19,2025-11-19,1,0.0,Delivered,Card
+718,62,19,2025-11-19,1,0.05,Delivered,Card
+719,20,20,2025-11-19,1,0.2,Delivered,Cash on Delivery
+720,107,7,2025-11-20,7,0.0,Delivered,Card
+721,46,8,2025-11-20,1,0.0,Delivered,Net Banking
+722,90,13,2025-11-20,2,0.05,Delivered,UPI
+723,11,18,2025-11-20,1,0.05,Delivered,Card
+724,17,20,2025-11-22,1,0.15,Returned,UPI
+725,68,8,2025-11-22,1,0.1,Delivered,Net Banking
+726,79,5,2025-11-23,1,0.1,Returned,Cash on Delivery
+727,21,8,2025-11-23,1,0.1,Delivered,Net Banking
+728,110,9,2025-11-25,2,0.0,Delivered,Card
+729,28,4,2025-11-26,6,0.05,Delivered,UPI
+730,4,12,2025-11-27,2,0.0,Delivered,UPI
+731,1,1,2025-11-27,2,0.1,Delivered,Cash on Delivery
+732,37,3,2025-11-28,2,0.05,Delivered,UPI
+733,78,17,2025-11-29,1,0.1,Delivered,Net Banking
+734,31,1,2025-11-29,1,0.2,Delivered,Card
+735,84,20,2025-11-30,1,0.05,Delivered,Card
+736,53,8,2025-11-30,3,0.2,Delivered,UPI
+737,43,13,2025-12-01,1,0.1,Delivered,Net Banking
+738,66,5,2025-12-01,2,0.05,Delivered,Net Banking
+739,98,20,2025-12-02,2,0.15,Delivered,Cash on Delivery
+740,52,17,2025-12-02,1,0.0,Delivered,Cash on Delivery
+741,103,17,2025-12-02,1,0.1,Delivered,Card
+742,24,17,2025-12-02,2,0.05,Delivered,Card
+743,1,9,2025-12-03,3,0.15,Delivered,Card
+744,117,4,2025-12-03,1,0.0,Delivered,UPI
+745,67,8,2025-12-05,3,0.05,Delivered,UPI
+746,57,11,2025-12-05,2,0.0,Delivered,Cash on Delivery
+747,97,2,2025-12-05,3,0.15,Cancelled,Card
+748,111,17,2025-12-06,2,0.05,Delivered,Cash on Delivery
+749,12,14,2025-12-07,2,0.0,Delivered,UPI
+750,17,15,2025-12-07,2,0.2,Delivered,Card
+751,51,19,2025-12-08,1,0.0,Shipped,UPI
+752,6,20,2025-12-08,2,0.0,Cancelled,UPI
+753,52,20,2025-12-09,1,0.15,Delivered,Card
+754,109,3,2025-12-09,2,0.0,Shipped,UPI
+755,9,11,2025-12-09,3,0.1,Delivered,Cash on Delivery
+756,112,14,2025-12-09,3,0.1,Delivered,Net Banking
+757,10,12,2025-12-09,1,0.05,Delivered,Card
+758,43,16,2025-12-10,1,0.0,Returned,Cash on Delivery
+759,55,4,2025-12-10,1,0.1,Delivered,Card
+760,6,18,2025-12-10,2,0.0,Delivered,UPI
+761,74,4,2025-12-11,1,0.15,Delivered,Card
+762,75,10,2025-12-11,5,0.0,Delivered,Net Banking
+763,23,15,2025-12-11,1,0.15,Delivered,Cash on Delivery
+764,93,1,2025-12-12,1,0.0,Delivered,Card
+765,80,8,2025-12-13,2,0.1,Delivered,Cash on Delivery
+766,98,7,2025-12-14,1,0.2,Delivered,UPI
+767,20,20,2025-12-15,1,0.05,Delivered,Cash on Delivery
+768,2,12,2025-12-16,3,0.0,Delivered,UPI
+769,47,7,2025-12-16,1,0.15,Delivered,UPI
+770,35,9,2025-12-16,1,0.05,Delivered,Cash on Delivery
+771,104,11,2025-12-17,1,0.0,Delivered,Card
+772,47,2,2025-12-17,2,0.05,Delivered,Card
+773,71,20,2025-12-18,4,0.1,Delivered,Cash on Delivery
+774,68,12,2025-12-18,1,0.05,Cancelled,Card
+775,103,7,2025-12-18,1,0.05,Delivered,UPI
+776,59,9,2025-12-19,1,0.1,Delivered,Cash on Delivery
+777,25,14,2025-12-19,1,0.0,Shipped,UPI
+778,36,15,2025-12-20,2,0.0,Delivered,Card
+779,85,8,2025-12-20,1,0.0,Delivered,Cash on Delivery
+780,7,16,2025-12-20,1,0.1,Delivered,Cash on Delivery
+781,17,7,2025-12-20,4,0.0,Delivered,UPI
+782,112,2,2025-12-21,1,0.05,Returned,UPI
+783,116,5,2025-12-21,1,0.1,Delivered,Cash on Delivery
+784,101,11,2025-12-21,2,0.15,Delivered,Cash on Delivery
+785,66,7,2025-12-21,3,0.1,Shipped,Cash on Delivery
+786,42,16,2025-12-21,1,0.0,Delivered,Net Banking
+787,17,1,2025-12-22,1,0.1,Delivered,Cash on Delivery
+788,36,17,2025-12-22,1,0.15,Returned,Net Banking
+789,119,2,2025-12-22,1,0.05,Returned,Net Banking
+790,85,8,2025-12-23,2,0.0,Cancelled,Net Banking
+791,114,1,2025-12-24,1,0.0,Delivered,Card
+792,61,15,2025-12-24,3,0.05,Delivered,Cash on Delivery
+793,37,1,2025-12-24,1,0.0,Shipped,Net Banking
+794,13,14,2025-12-25,1,0.2,Delivered,Card
+795,103,15,2025-12-27,1,0.0,Shipped,Cash on Delivery
+796,91,20,2025-12-28,1,0.05,Shipped,Net Banking
+797,73,7,2025-12-28,1,0.0,Delivered,UPI
+798,112,1,2025-12-29,1,0.0,Delivered,Cash on Delivery
+799,52,19,2025-12-29,1,0.1,Delivered,Card
+800,2,6,2025-12-29,5,0.1,Delivered,UPI
