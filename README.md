@@ -1,6 +1,6 @@
 # Data Analyst Portfolio Projects — Vignesh
 
-Two hands-on portfolio projects built with **synthetic/sample data** (clearly labelled; not employer or real business data), designed to demonstrate Excel, SQL, Python and dashboard skills at interview.
+Two hands-on portfolio projects built with **synthetic/sample data** (clearly labelled; not employer or real business data), demonstrating Excel, SQL, Python and dashboard skills.
 
 ## 1. Excel — Retail Sales Performance Dashboard
 Folder: `01-excel-retail-sales-dashboard/`
@@ -12,4 +12,4 @@ Folder: `02-sql-python-customer-orders-analysis/`
 - 120 customers, 20 products, 800 synthetic orders as CSVs; a `.sql` file with schema + 12 queries (joins, CTEs, window functions, subqueries); a runnable pandas + sqlite3 + matplotlib script that cleans data, runs the analysis, cross-checks totals, and outputs summary CSVs and charts.
 - Headline numbers: ₹2,204,774 valid-order revenue, ₹821,044 profit (37.2% margin), ₹3,066 average order value, 116 buying customers.
 
-Each project folder has its own README with business questions, methods, findings, run instructions and interview talking points.
+Each project folder has its own README with business questions, methods, findings and run instructions.
