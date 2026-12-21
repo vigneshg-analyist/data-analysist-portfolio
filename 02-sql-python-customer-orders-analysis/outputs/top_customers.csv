@@ -1,0 +1,11 @@
+customer_id,customer_name,segment,city,orders,revenue
+77,Kavin Menon,Premium,Jaipur,7,59140.1
+1,Rohan Verma,Premium,Delhi,14,49556.1
+71,Nisha Sharma,Premium,Kolkata,10,46341.1
+22,Diya Menon,Premium,Kolkata,11,44996.7
+2,Divya Chandra,Regular,Chennai,10,44584.2
+51,Vikram Murugan,Premium,Delhi,11,42024.05
+57,Shruti Patel,Premium,Kolkata,9,41427.4
+98,Priya Anand,Regular,Kolkata,9,40054.7
+109,Keerthi Kumar,Regular,Chennai,9,39312.45
+17,Karthik Singh,Premium,Delhi,11,38731.5

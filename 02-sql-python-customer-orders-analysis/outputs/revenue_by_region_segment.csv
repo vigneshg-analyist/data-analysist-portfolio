@@ -1,0 +1,13 @@
+region,segment,orders,customers,revenue
+South,Regular,170,30,527623.75
+West,Regular,145,24,385615.75
+North,Premium,88,10,327557.85
+South,Premium,95,11,275148.55
+North,Regular,70,13,190855.75
+East,Premium,47,5,171384.15
+East,Regular,44,7,137556.45
+West,Premium,25,2,65224.45
+East,New,12,4,39123.5
+South,New,13,4,38081.3
+North,New,3,3,28209.1
+West,New,7,3,18393.75
